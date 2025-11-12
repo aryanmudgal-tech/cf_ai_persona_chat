@@ -91,6 +91,14 @@ Your Pages site will be at: `https://cf_ai_persona_chat.pages.dev`
 
 **Note:** You may need to update the `API_BASE` constant in `pages/app.js` to point to your deployed Worker URL for production.
 
+### Live Demo
+
+**Deployed Application:**
+- 🌐 **Frontend:** https://ac2504b1.cf-ai-persona-chat.pages.dev
+- ⚡ **API Worker:** https://cf_ai_persona_chat.aryanmudgal4493.workers.dev
+
+Try it now - no installation required!
+
 ## 🏗️ Architecture
 
 ```
