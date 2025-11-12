@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historical Persona Chat - Cloudflare AI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar for conversation history -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h3>💬 Conversations</h3>
+        <button id="toggleSidebar" class="btn-icon" title="Toggle sidebar">☰</button>
+      </div>
+      <button id="newConversation" class="btn-new-conversation">+ New Conversation</button>
+      <div class="conversation-list" id="conversationList">
+        <!-- Conversations will be dynamically added here -->
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main-content">
+    <header class="header">
+      <h1>💬 Historical Persona Chat</h1>
+      <p class="subtitle">Powered by Cloudflare Workers AI</p>
+    </header>
+
+    <div class="persona-selector">
+      <label for="personaSelect">Choose a Historical Figure:</label>
+      <select id="personaSelect">
+        <option value="">Loading personas...</option>
+      </select>
+      <button id="resetBtn" class="btn-secondary" title="Clear conversation">🔄 Reset</button>
+    </div>
+
+    <div id="cutoffBanner" class="cutoff-banner" style="display: none;">
+      <span id="cutoffText"></span>
+    </div>
+
+    <div class="chat-container">
+      <div id="chatMessages" class="chat-messages">
+        <div class="welcome-message">
+          <h2>Welcome to Historical Persona Chat</h2>
+          <p>Select a historical figure above and start a conversation. The AI will role-play as that person with knowledge limited to their era.</p>
+          <p><strong>Available personas:</strong> Abraham Lincoln, Winston Churchill, Marie Curie, Cleopatra VII, Mahatma Gandhi</p>
+        </div>
+      </div>
+
+      <div class="chat-input-container">
+        <textarea 
+          id="messageInput" 
+          class="message-input" 
+          placeholder="Type your message here..."
+          rows="2"
+        ></textarea>
+        <button id="sendBtn" class="btn-primary">
+          <span id="sendBtnText">Send</span>
+        </button>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>Built with Cloudflare Workers AI (Llama 3.3), Durable Objects, and Pages</p>
+      <p class="tech-stack">
+        <span class="badge">Workers AI</span>
+        <span class="badge">Durable Objects</span>
+        <span class="badge">Cloudflare Pages</span>
+        <span class="badge">TypeScript</span>
+      </p>
+    </footer>
+    </main>
+  </div>
+
+  <div id="errorToast" class="toast toast-error" style="display: none;"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
+

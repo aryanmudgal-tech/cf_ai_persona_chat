@@ -1,0 +1,19 @@
+name = "cf_ai_persona_chat"
+main = "src/index.ts"
+compatibility_date = "2025-11-10"
+workers_dev = true
+
+[ai]
+binding = "AI"
+
+[[durable_objects.bindings]]
+name = "CONVO_DO"
+class_name = "ConversationDO"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ConversationDO"]
+
+[vars]
+ALLOWED_PERSONAS = "lincoln,churchill,marie_curie,cleopatra,gandhi"
+

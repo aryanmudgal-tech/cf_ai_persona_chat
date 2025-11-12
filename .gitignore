@@ -1,0 +1,14 @@
+node_modules
+dist
+.wrangler
+.dev.vars
+.mf
+*.log
+.DS_Store
+.env
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
